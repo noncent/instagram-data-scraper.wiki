@@ -3,7 +3,7 @@
 > Well, this script follows Simple Page Source Scrap & Parsing techniques. InSSS (Instagram Super Scraper) has script
 > to get page source from Instagram and parse-filter code-nodes-text to get required information.
 
-> Instagram has a JavaSript JSON data in their html source while display the user's information by link
+> Instagram has a JavaScript JSON data in their html source while display the user's information by link
 > like https://www.instagram.com/user-account/.
 
 > Instagram shows only 10 Posts once in Single Request, You can see the user's Basic information like user name,
